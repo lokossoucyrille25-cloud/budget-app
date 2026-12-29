@@ -24,7 +24,12 @@ export default function Home() {
   }, []);
 
   if (user === undefined) {
-    return <div className="splash">💰 Budget Mensuel…</div>;
+    return (
+      <div className="splash">
+        <img src="/logo.svg" alt="" className="splash-logo" />
+        <span>Budget Mensuel…</span>
+      </div>
+    );
   }
   if (!user) {
     return <AuthScreen onAuth={(u) => setUser(u)} />;

@@ -70,12 +70,20 @@ textarea {
 .splash {
   min-height: 100vh;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 14px;
   font-size: 1.3rem;
   font-weight: 700;
   color: var(--primary);
   background: radial-gradient(circle at 20% 20%, #e8efff, #f2f5fc 60%);
+}
+.splash-logo {
+  width: 76px;
+  height: 76px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(30, 60, 114, 0.25);
 }
 
 /* ───────── Auth ───────── */
@@ -108,8 +116,10 @@ textarea {
   bottom: -140px;
 }
 .auth-hero .logo {
-  font-size: 3rem;
-  line-height: 1;
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
 }
 .auth-hero h1 {
   color: #fff;
@@ -178,9 +188,19 @@ textarea {
   overflow-y: auto;
 }
 .sidebar .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-size: 1.25rem;
   font-weight: 800;
   letter-spacing: 0.2px;
+}
+.sidebar .brand-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
 .sidebar .who {
   font-size: 0.82rem;

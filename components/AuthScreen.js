@@ -56,7 +56,7 @@ export default function AuthScreen({ onAuth }) {
   return (
     <div className="auth-wrap">
       <div className="auth-hero">
-        <div className="logo">💰</div>
+        <img src="/logo.svg" alt="Logo Budget Mensuel" className="logo" />
         <h1>Budget Mensuel</h1>
         <p>
           Suivez vos revenus, vos dépenses et votre épargne en FCFA — seul ou en

@@ -180,7 +180,10 @@ export default function AppShell({ user, onUserChange, onLogout }) {
     <div className="shell">
       <aside className="sidebar">
         <div className="side-top">
-          <div className="brand">💰 Budget Mensuel</div>
+          <div className="brand">
+            <img src="/logo.svg" alt="" className="brand-logo" />
+            <span>Budget Mensuel</span>
+          </div>
         </div>
         <div className="who">
           👤 {user.display_name || user.username}

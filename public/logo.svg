@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Budget Mensuel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#142a55"/>
+      <stop offset="0.5" stop-color="#1e3c72"/>
+      <stop offset="1" stop-color="#2a5298"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.22" cy="0.18" r="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coin" x1="0.15" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0" stop-color="#ffe98a"/>
+      <stop offset="0.5" stop-color="#f7c531"/>
+      <stop offset="1" stop-color="#e0960c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#glow)"/>
+  <circle cx="256" cy="256" r="150" fill="url(#coin)"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#a86d05" stroke-opacity="0.45" stroke-width="10"/>
+  <circle cx="256" cy="256" r="122" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="8"/>
+  <path d="M202 166 H310 V200 H236 V240 H300 V274 H236 V346 H202 Z" fill="#142a55"/>
+</svg>

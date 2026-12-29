@@ -4,6 +4,15 @@ export const metadata = {
   title: "Budget Mensuel — FCFA",
   description:
     "Suivi de budget personnel et familial en FCFA : revenus, dépenses, charges fixes, objectifs d'épargne.",
+  applicationName: "Budget Mensuel",
+  appleWebApp: {
+    capable: true,
+    title: "Budget Mensuel",
+    statusBarStyle: "default",
+  },
+  other: {
+    "apple-mobile-web-app-capable": "yes",
+  },
 };
 
 export const viewport = {
